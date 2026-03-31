@@ -1,7 +1,7 @@
 #include <SPI.h>
 #include <nRF24L01.h>
 #include <RF24.h>
-
+// NRF pins (same as your code)
 // NRF pins (same as your code)
 #define CE_PIN 9
 #define CSN_PIN 8
